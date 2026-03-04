@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task3", "Task3.csproj", "{B3C6BA81-2661-4798-88E9-E9D0B0AB609C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{3E880185-1645-410D-982A-6846E8AF2839}"
+	ProjectSection(SolutionItems) = preProject
+		DiscountForm.cs = DiscountForm.cs
+		PasswordForm.cs = PasswordForm.cs
+		TemperatureForm.cs = TemperatureForm.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3C6BA81-2661-4798-88E9-E9D0B0AB609C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3C6BA81-2661-4798-88E9-E9D0B0AB609C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3C6BA81-2661-4798-88E9-E9D0B0AB609C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3C6BA81-2661-4798-88E9-E9D0B0AB609C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8FFEC15B-3250-4BEC-9F4E-EC738CE432E5}
+	EndGlobalSection
+EndGlobal
